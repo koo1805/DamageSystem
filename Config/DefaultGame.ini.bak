@@ -1,0 +1,8 @@
+[/Script/EngineSettings.GeneralProjectSettings]
+ProjectID=2A10D39F4C1EDB7A134A928815E13FB5
+ProjectName=Third Person Game Template
+
+[ConsoleVariables]
+CommonUI.CheckKeyboardFocusAndParentage=1
+CommonUI.DisallowUserFocusedWidgetForPendingFocusRecipient=1
+CommonUI.FallbackToDesiredOnAutoRestoreFailure=1
